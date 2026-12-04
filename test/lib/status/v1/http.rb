@@ -63,10 +63,6 @@ module Status
       def payload_method?(method)
         %w[post put patch].include?(method)
       end
-
-      def patch(path, payload, opts = {})
-        with_exception { resource(path, opts).patch(payload) }
-      end
     end
   end
 end
