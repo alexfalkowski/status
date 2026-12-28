@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/alexfalkowski/go-health/v2 v2.45.1
-	github.com/alexfalkowski/go-service/v4 v4.6.0
+	github.com/alexfalkowski/go-service/v4 v4.7.0
 	github.com/alexfalkowski/go-signal/v2 v2.2.0
 )
 
